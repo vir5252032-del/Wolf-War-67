@@ -1,0 +1,215 @@
+{
+  "updatedAt": "2026-11-28",
+  "note": "Confirmed upcoming fixtures from official schedules available on 28 November 2026. This is a static snapshot, not a live feed. Check source links for changes.",
+  "fixtures": [
+    {
+      "id": "scd-2026-12-10",
+      "category": "scdelhi",
+      "competition": "Indian Super League",
+      "home": "Kerala Blasters FC",
+      "away": "Sporting Club Delhi",
+      "kickoff": "2026-12-10T17:00:00+05:30",
+      "venue": "Jawaharlal Nehru Stadium, Kochi",
+      "source": "https://www.scdelhi.in/fixtures",
+      "status": "scheduled"
+    },
+    {
+      "id": "scd-2026-12-16",
+      "category": "scdelhi",
+      "competition": "Indian Super League",
+      "home": "Odisha FC",
+      "away": "Sporting Club Delhi",
+      "kickoff": "2026-12-16T19:30:00+05:30",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "source": "https://www.scdelhi.in/fixtures",
+      "status": "scheduled"
+    },
+    {
+      "id": "scd-2026-12-20",
+      "category": "scdelhi",
+      "competition": "Indian Super League",
+      "home": "Sporting Club Delhi",
+      "away": "Churchill Brothers SC",
+      "kickoff": "2026-12-20T17:00:00+05:30",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "source": "https://www.scdelhi.in/fixtures",
+      "status": "scheduled"
+    },
+    {
+      "id": "scd-2027-01-10",
+      "category": "scdelhi",
+      "competition": "Indian Super League",
+      "home": "Sporting Club Delhi",
+      "away": "Punjab FC",
+      "kickoff": "2027-01-10T19:30:00+05:30",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "source": "https://www.scdelhi.in/fixtures",
+      "status": "scheduled"
+    },
+    {
+      "id": "scd-2027-01-17",
+      "category": "scdelhi",
+      "competition": "Indian Super League",
+      "home": "Sporting Club Delhi",
+      "away": "Chennaiyin FC",
+      "kickoff": "2027-01-17T17:00:00+05:30",
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "source": "https://www.scdelhi.in/fixtures",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2026-12-13",
+      "category": "indiacricket",
+      "competition": "India vs Sri Lanka · ODI",
+      "home": "India",
+      "away": "Sri Lanka",
+      "kickoff": "2026-12-13T14:00:00+05:30",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "source": "https://www.bcci.tv/news/article/first-odi-between-india-and-sri-lanka-shifted-from-delhi-to-visakhapatnam",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2026-12-16",
+      "category": "indiacricket",
+      "competition": "India vs Sri Lanka · ODI",
+      "home": "India",
+      "away": "Sri Lanka",
+      "kickoff": "2026-12-16T14:00:00+05:30",
+      "venue": "Bengaluru",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2026-12-19",
+      "category": "indiacricket",
+      "competition": "India vs Sri Lanka · ODI",
+      "home": "India",
+      "away": "Sri Lanka",
+      "kickoff": "2026-12-19T14:00:00+05:30",
+      "venue": "Ahmedabad",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2026-12-22",
+      "category": "indiacricket",
+      "competition": "India vs Sri Lanka · T20I",
+      "home": "India",
+      "away": "Sri Lanka",
+      "kickoff": "2026-12-22T19:00:00+05:30",
+      "venue": "Rajkot",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2026-12-24",
+      "category": "indiacricket",
+      "competition": "India vs Sri Lanka · T20I",
+      "home": "India",
+      "away": "Sri Lanka",
+      "kickoff": "2026-12-24T19:00:00+05:30",
+      "venue": "Cuttack",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2026-12-27",
+      "category": "indiacricket",
+      "competition": "India vs Sri Lanka · T20I",
+      "home": "India",
+      "away": "Sri Lanka",
+      "kickoff": "2026-12-27T19:00:00+05:30",
+      "venue": "Pune",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-01-03",
+      "category": "indiacricket",
+      "competition": "India vs Zimbabwe · ODI",
+      "home": "India",
+      "away": "Zimbabwe",
+      "kickoff": "2027-01-03T14:00:00+05:30",
+      "venue": "Kolkata",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-01-06",
+      "category": "indiacricket",
+      "competition": "India vs Zimbabwe · ODI",
+      "home": "India",
+      "away": "Zimbabwe",
+      "kickoff": "2027-01-06T14:00:00+05:30",
+      "venue": "Hyderabad",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-01-09",
+      "category": "indiacricket",
+      "competition": "India vs Zimbabwe · ODI",
+      "home": "India",
+      "away": "Zimbabwe",
+      "kickoff": "2027-01-09T14:00:00+05:30",
+      "venue": "Mumbai",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-01-21",
+      "category": "indiacricket",
+      "competition": "India vs Australia · Test",
+      "home": "India",
+      "away": "Australia",
+      "kickoff": "2027-01-21T09:30:00+05:30",
+      "venue": "Nagpur",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-01-29",
+      "category": "indiacricket",
+      "competition": "India vs Australia · Test",
+      "home": "India",
+      "away": "Australia",
+      "kickoff": "2027-01-29T09:30:00+05:30",
+      "venue": "Chennai",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-02-11",
+      "category": "indiacricket",
+      "competition": "India vs Australia · Test",
+      "home": "India",
+      "away": "Australia",
+      "kickoff": "2027-02-11T09:00:00+05:30",
+      "venue": "Guwahati",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-02-19",
+      "category": "indiacricket",
+      "competition": "India vs Australia · Test",
+      "home": "India",
+      "away": "Australia",
+      "kickoff": "2027-02-19T09:30:00+05:30",
+      "venue": "Ranchi",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    },
+    {
+      "id": "indcr-2027-02-27",
+      "category": "indiacricket",
+      "competition": "India vs Australia · Test",
+      "home": "India",
+      "away": "Australia",
+      "kickoff": "2027-02-27T09:30:00+05:30",
+      "venue": "Ahmedabad",
+      "source": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+      "status": "scheduled"
+    }
+  ]
+}
